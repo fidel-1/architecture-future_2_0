@@ -34,3 +34,6 @@ terraform.rc
 *.secret.tfvars
 
 # Keep Task4/terraform.tfvars tracked: it is required by the assignment.
+
+# Generated tech radar runtime
+Task3/tech_radar/.techradar/
