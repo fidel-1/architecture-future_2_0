@@ -1,0 +1,36 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Temporary files and logs
+*.tmp
+*.bak
+*.log
+
+# Node.js (tech radar)
+node_modules/
+npm-debug.log*
+
+# Terraform generated files
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Local Terraform values that may contain secrets
+*.auto.tfvars
+*.auto.tfvars.json
+*.secret.tfvars
+
+# Keep Task4/terraform.tfvars tracked: it is required by the assignment.
